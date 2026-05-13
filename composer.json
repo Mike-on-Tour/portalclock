@@ -3,8 +3,8 @@
 	"type": "phpbb-extension",
 	"description": "Board3 Portal extension displaying a station clock",
 	"homepage": "https://www.mike-on-tour.com/mot/mot_portalclock.php",
-	"version": "0.1.0",
-	"time": "2022-06-13 12:11:57",
+	"version": "0.1.1",
+	"time": "2022-10-04 12:11:57",
 	"license": "GPL-2.0-only",
 	"authors": [
 		{
