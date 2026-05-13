@@ -1,0 +1,14 @@
+services:
+    mot.portalclock:
+        class: mot\portalclock\mot_portalclock
+        arguments:
+            - '@auth'
+            - '@config'
+            - '@dbal.conn'
+            - '@language'
+            - '@request'
+            - '@template'
+            - '@user'
+            - '@board3.portal.modules_helper'
+        tags:
+            - { name: board3.portal.module }

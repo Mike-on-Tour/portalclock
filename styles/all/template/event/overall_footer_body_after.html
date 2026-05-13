@@ -1,0 +1,21 @@
+<script>
+// <![CDATA[
+	var mot_clock = new StationClock("mot_portalclock");
+
+	mot_clock.body = {{ ACP_MOT_PORTALCLOCK_BODY }};
+	mot_clock.dial = {{ ACP_MOT_PORTALCLOCK_DIAL }};
+	mot_clock.hourHand = {{ ACP_MOT_PORTALCLOCK_HOURHAND }};
+	mot_clock.minuteHand = {{ ACP_MOT_PORTALCLOCK_MINHAND }};
+	mot_clock.secondHand = {{ ACP_MOT_PORTALCLOCK_SECHAND }};
+	mot_clock.boss = {{ ACP_MOT_PORTALCLOCK_BOSS }};
+	mot_clock.minuteHandBehavior = {{ ACP_MOT_PORTALCLOCK_MINHAND_BEHAVIOR }};
+	mot_clock.secondHandBehavior = {{ ACP_MOT_PORTALCLOCK_SECHAND_BEHAVIOR }};
+
+	mot_clock_animate();
+
+	function mot_clock_animate() {
+		mot_clock.draw();
+		window.setTimeout("mot_clock_animate()", 50);
+	}
+// ]]>
+</script>
