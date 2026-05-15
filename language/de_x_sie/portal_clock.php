@@ -1,8 +1,8 @@
 <?php
 /**
 *
-* @package Board3 Portal v2.1.x
-* @copyright (c) 2022 Mike-on-Tour
+* @package Portal Clock v1.0.0 for Board3 Portal
+* @copyright (c) 2022 - 2026 Mike-on-Tour
 * @license http://opensource.org/licenses/gpl-2.0.php GNU General Public License v2
 *
 */
@@ -33,13 +33,13 @@ if (empty($lang) || !is_array($lang))
 // in a url you again do not need to specify an order e.g., 'Click %sHERE%s' is fine
 $lang = array_merge($lang, [
 	// Module
-	'MOT_PORTALCLOCK'						=> 'Bahnhofsuhr',
+	'MOT_PORTALCLOCK'							=> 'Bahnhofsuhr',
 
 	// Activation error messges
 	'MOT_PORTALCLOCK_EXT_NOT_ENABLE_ERROR'		=> 'Die Erweiterung „%1$s“ kann nicht aktiviert werden. Prüfen Sie die Voraussetzungen, die für die Erweiterung notwendig sind.',
 	'MOT_PORTALCLOCK_NO_PORTAL_ERROR'			=> 'Bahnhofsuhr kann nicht aktiviert werden, weil das Portal nicht aktiv ist',
 	'MOT_PORTALCLOCK_PHPBB_VERSION_ERROR'		=> 'Minimum ist phpBB %1$s, aber kleiner als „%2$s“',
-	'MOT_PORTALCLOCK_PHP_VERSION_ERROR'			=> 'Minimum PHP-Version ist „%1$s“',
+	'MOT_PORTALCLOCK_PHP_VERSION_ERROR'			=> 'Minimum PHP-Version ist „%1$s“, aber kleiner als „%2$s“',
 
 	//ACP
 	'ACP_MOT_PORTALCLOCK_SETTINGS'				=> 'Einstellungen für die Bahnhofsuhr',

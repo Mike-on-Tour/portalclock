@@ -1,8 +1,8 @@
 <?php
 /**
 *
-* @package Board3 Portal v2.1.x
-* @copyright (c) 2022 Mike-on-Tour
+* @package Portal Clock v1.0.0 for Board3 Portal
+* @copyright (c) 2022 - 2026 Mike-on-Tour
 * @license http://opensource.org/licenses/gpl-2.0.php GNU General Public License v2
 *
 */
@@ -37,9 +37,9 @@ $lang = array_merge($lang, [
 
 	// Activation error messges
 	'MOT_PORTALCLOCK_EXT_NOT_ENABLE_ERROR'		=> 'The extension „%1$s“ can not be enabled. Please check whether the necessary requirements for this extension are satisfied.',
-	'MOT_PORTALCLOCK_NO_PORTAL_ERROR'			=> 'You need to install and activate „Board3 Portal“ prior to activating this extensiion',
+	'MOT_PORTALCLOCK_NO_PORTAL_ERROR'			=> 'You need to install and activate „Board3 Portal“ prior to activating this extension',
 	'MOT_PORTALCLOCK_PHPBB_VERSION_ERROR'		=> 'Minimum version of phpBB required is „%1$s“ but less than „%2$s“',
-	'MOT_PORTALCLOCK_PHP_VERSION_ERROR'			=> 'Minimum version of PHP is „%1$s“',
+	'MOT_PORTALCLOCK_PHP_VERSION_ERROR'			=> 'Minimum version of PHP is „%1$s“ but less than „%2$s“',
 
 	//ACP
 	'ACP_MOT_PORTALCLOCK_SETTINGS'				=> 'Settings for members without user-group and warnings',

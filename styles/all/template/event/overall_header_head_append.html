@@ -1,1 +1,3 @@
-{% INCLUDEJS '@mot_portalclock/thirdparty/station-clock.js' %}
+{% if ACP_MOT_PORTALCLOCK_BODY != null %}
+	{% INCLUDEJS '@mot_portalclock/thirdparty/station-clock.js' %}
+{% endif %}

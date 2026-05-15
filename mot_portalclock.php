@@ -1,18 +1,14 @@
 <?php
 /**
 *
-* @package Board3 Portal v2.1.x
-* @copyright (c) 2022 Mike-on-Tour
+* @package Portal Clock v1.0.0 for Board3 Portal
+* @copyright (c) 2022 - 2026 Mike-on-Tour
 * @license http://opensource.org/licenses/gpl-2.0.php GNU General Public License v2
 *
 */
 
 namespace mot\portalclock;
 
-/**
-* @package check_users
-* @copyright (c) 2011 - 2019 Mike-on-Tour
-*/
 class mot_portalclock extends \board3\portal\modules\module_base
 {
 	/**
@@ -38,48 +34,17 @@ class mot_portalclock extends \board3\portal\modules\module_base
 
 	/**
 	* module-language file
-	* file must be in "language/{$user->lang}/mods/portal/"
+	* file must be in "language/{$user->data['user_lang']}/mods/portal/"
 	*/
 	public $language = [
 		'vendor'	=>	'mot/portalclock',
 		'file'		=>	'portal_clock',
 	];
 
-	/** @var \phpbb\auth\auth */
-	protected $auth;
-
-	/** @var \phpbb\config\config */
-	protected $config;
-
-	/** @var \phpbb\db\driver\driver_interface */
-	protected $db;
-
-	/** @var \phpbb\language\language $language */
-	protected $lang;
-
-	/** @var \phpbb\request\request */
-	protected $request;
-
-	/** @var \phpbb\template\template */
-	protected $template;
-
-	/** @var \phpbb\user */
-	protected $user;
-
-	/** @var \ext\board3\portal\includes\modules_helper */
-	protected $modules_helper;
-
-	public function __construct(\phpbb\auth\auth $auth, \phpbb\config\config $config, \phpbb\db\driver\driver_interface $db, \phpbb\language\language $lang,
-								\phpbb\request\request $request, \phpbb\template\template $template, \phpbb\user $user, $modules_helper)
+	public function __construct(protected \phpbb\auth\auth $auth, protected \phpbb\config\config $config, protected \phpbb\db\driver\driver_interface $db,
+								protected \phpbb\language\language $lang, protected \phpbb\request\request $request, protected \phpbb\template\template $template,
+								protected \phpbb\user $user, protected \board3\portal\includes\modules_helper $modules_helper)
 	{
-		$this->auth = $auth;
-		$this->config = $config;
-		$this->db = $db;
-		$this->lang = $lang;
-		$this->request = $request;
-		$this->template = $template;
-		$this->user = $user;
-		$this->modules_helper = $modules_helper;
 	}
 
 

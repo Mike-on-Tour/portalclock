@@ -1,6 +1,5 @@
 {% if ACP_MOT_PORTALCLOCK_BODY != null %}
 	<script>
-	// <![CDATA[
 		var mot_clock = new StationClock("mot_portalclock");
 
 		mot_clock.body = {{ ACP_MOT_PORTALCLOCK_BODY }};
@@ -18,6 +17,5 @@
 			mot_clock.draw();
 			window.setTimeout("mot_clock_animate()", 50);
 		}
-	// ]]>
 	</script>
 {% endif %}
