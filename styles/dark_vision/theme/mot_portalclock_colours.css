@@ -1,0 +1,9 @@
+:root {
+	--body-shadow: #00000080;	/* rgba(0,0,0,0.5) */
+	--dial-color: rgba(151, 101, 10, 1);
+	--hand-shadow: #0000004D;	/* rgba(0,0,0,0.3) */
+	--hour-hand: rgba(195, 130, 12, 1);
+	--minute-hand: rgba(195, 130, 12, 1);
+	--second-hand: rgba(231, 169, 56, 1);
+	--boss-shadow: #00000033;
+}

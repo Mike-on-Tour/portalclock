@@ -92,32 +92,32 @@ class StationClock {
 
 		// clock body
 		this.body              = RoundBody;
-		this.bodyShadowColor   = "rgba(0,0,0,0.5)";
+		this.bodyShadowColor   = getComputedStyle(document.documentElement).getPropertyValue('--body-shadow');
 		this.bodyShadowOffsetX = 0.03;
 		this.bodyShadowOffsetY = 0.03;
 		this.bodyShadowBlur    = 0.06;
 
 		// body dial
 		this.dial              = GermanStrokeDial;
-		this.dialColor         = 'rgb(60,60,60)';
+		this.dialColor         = getComputedStyle(document.documentElement).getPropertyValue('--dial-color');
 
 		// clock hands
 		this.hourHand          = PointedHourHand;
 		this.minuteHand        = PointedMinuteHand;
 		this.secondHand        = HoleShapedSecondHand;
-		this.handShadowColor   = 'rgba(0,0,0,0.3)';
+		this.handShadowColor   = getComputedStyle(document.documentElement).getPropertyValue('--hand-shadow');
 		this.handShadowOffsetX = 0.03;
 		this.handShadowOffsetY = 0.03;
 		this.handShadowBlur    = 0.04;
 
 		// clock colors
-		this.hourHandColor     = 'rgb(0,0,0)';
-		this.minuteHandColor   = 'rgb(0,0,0)';
-		this.secondHandColor   = 'rgb(200,0,0)';
+		this.hourHandColor     = getComputedStyle(document.documentElement).getPropertyValue('--hour-hand');
+		this.minuteHandColor   = getComputedStyle(document.documentElement).getPropertyValue('--minute-hand');
+		this.secondHandColor   = getComputedStyle(document.documentElement).getPropertyValue('--second-hand');
 
 		// clock boss
 		this.boss              = NoBoss;
-		this.bossShadowColor   = "rgba(0,0,0,0.2)";
+		this.bossShadowColor   = getComputedStyle(document.documentElement).getPropertyValue('--boss-shadow');
 		this.bossShadowOffsetX = 0.02;
 		this.bossShadowOffsetY = 0.02;
 		this.bossShadowBlur    = 0.03;

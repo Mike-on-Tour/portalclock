@@ -1,6 +1,6 @@
 # Portal Clock
 
-![Version: 1.0.1](https://img.shields.io/badge/Version-1.0.1-green)  
+![Version: 1.1.0](https://img.shields.io/badge/Version-1.1.0-green)  
   
 ![phpBB >=3.3.9, < 3.4.0@dev](https://img.shields.io/badge/phpBB->=3.3.9,%20<3.4.0@dev-009BDF)
 
