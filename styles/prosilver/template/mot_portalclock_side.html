@@ -1,4 +1,24 @@
-{{ definition.C_BLOCK_H_L }}{% if definition.S_BLOCK_ICON %}<img src="{{ definition.IMAGE_SRC }}" width="{{ definition.IMAGE_WIDTH }}" height="{{ definition.IMAGE_HEIGHT }}" alt="">&nbsp;{% endif %}{{ lang('MOT_PORTALCLOCK') }}{{ definition.C_BLOCK_H_R }}
+{#
+*
+* @package Portal Clock v1.0.1 for Board3 Portal
+* @copyright (c) 2022 - 2026 Mike-on-Tour
+* @license http://opensource.org/licenses/gpl-2.0.php GNU General Public License v2
+*
+#}
+
+{{ definition.C_BLOCK_H_L }}
+
+{% if definition.S_BLOCK_ICON %}
+	{% if definition.FA_ENABLED %}
+		<i class="icon b3p-icon fa {{ definition.FA_ICON }}" style="font-size: {{ definition.FA_SIZE }}px;" aria-hidden="true"></i>
+	{% else %}
+		<img src="{{ definition.IMAGE_SRC }}" width="{{ definition.IMAGE_WIDTH }}" height="{{ definition.IMAGE_HEIGHT }}" alt="">
+	{% endif %}
+{% endif %}
+
+{{ definition.TITLE }}
+
+{{ definition.C_BLOCK_H_R }}
 	<ul class="topiclist forums">
 		<li>
 			<dl>

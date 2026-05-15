@@ -4,6 +4,19 @@ All changes to `Portal Clock` will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [1.0.1] - 2026-05-14
+
+### Added
+
+### Changed
+
+### Fixed
+-	Enabled the (so far neglected) display of FA icons instead of a graphical icon in the title of the frontend module `styles/prosilver/template/mot_portalclock_side.html`
+	(many thanks to Kirk for pointing in that direction)
+  
+### Removed
+  
+  
 ## [1.0.0] - 2026-05-13
 
 ### Added

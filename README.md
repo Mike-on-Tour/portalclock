@@ -1,6 +1,6 @@
 # Portal Clock
 
-![Version: 1.0.0](https://img.shields.io/badge/Version-1.0.0-green)  
+![Version: 1.0.1](https://img.shields.io/badge/Version-1.0.1-green)  
   
 ![phpBB >=3.3.9, < 3.4.0@dev](https://img.shields.io/badge/phpBB->=3.3.9,%20<3.4.0@dev-009BDF)
 
@@ -11,4 +11,4 @@
 [![Build Status](https://github.com/Mike-on-Tour/portalclock/workflows/Tests/badge.svg)](https://github.com/Mike-on-Tour/portalclock/actions)
 
 ## Description
-Portal Clock adds a stationlike clock to the Board3 Portal, it can be configured within it's ACP page of the Board3 Portal modules page
+Portal Clock adds an analogue stationlike clock to the Board3 Portal, it can be configured within it's ACP page of the Board3 Portal modules page
